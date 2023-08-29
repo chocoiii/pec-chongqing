@@ -1,0 +1,30 @@
+= 标题：管理系统_接口文档
+
+
+[[_overview]]
+== Overview
+描述：用于管理集团旗下公司的人员信息,具体包括XXX,XXX模块…
+
+
+=== Version information
+[%hardbreaks]
+__Version__ : 版本号:4.4.0
+
+
+=== Contact information
+[%hardbreaks]
+__Contact__ : Pec
+
+
+=== URI scheme
+[%hardbreaks]
+__Host__ : localhost:8080
+__BasePath__ : /
+
+
+=== Tags
+
+* test-controller : Test Controller
+
+
+
