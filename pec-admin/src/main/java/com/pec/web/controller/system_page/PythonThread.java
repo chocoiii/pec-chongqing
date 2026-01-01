@@ -29,7 +29,7 @@ public class PythonThread implements Runnable{
     private DBAccessJDBCImply db;
 
     public static String python_script = "/home/pec-Sepa/FaultWarning/charging_pile_warning_service.py";
-    public static String python_exe = "/home/pec-Sepa/pec_venv/bin/python";
+    public static String python_exe = "python3";
 
     public void setDb(DBAccessJDBCImply db){
         this.db = db;
